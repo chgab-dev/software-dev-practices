@@ -7,7 +7,10 @@
             "label": "Run promises.js",
             "type": "shell",
             "command": "node",
-            "args": ["promises.js"]
+            "args": [
+                "promises.js"
+            ],
+            "problemMatcher": []
         }
     ]
 }
